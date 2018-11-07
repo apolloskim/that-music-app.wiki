@@ -9,7 +9,6 @@
 | password digest| string       | not null |
 | session token | string      | not null, indexed, unique |
 | playlist_id   | integer      | unique  |
-| friend_id   | integer       | unique  |
 | created at    | datetime      | not null |
 | updated at    | datetime      | not null  |
 
@@ -20,6 +19,8 @@
 | id            | integer       | not null, primary key |
 | name          | string        | not null, indexed  |
 | album_id      | integer       | not null |
+| created at    | datetime      | not null |
+| updated at    | datetime      | not null  |
 
 ## albums
 
@@ -27,7 +28,9 @@
 | ------------- |:-------------:| -----: |
 | id            | integer       | not null, primary key |
 | name          | string        | not null, indexed  |
-| artist_id      | integer       | not null |
+| artist_id     | integer       | not null |
+| created at    | datetime      | not null |
+| updated at    | datetime      | not null |
 
 ## artists
 
@@ -35,6 +38,8 @@
 | ------------- |:-------------:| -----: |
 | id            | integer       | not null, primary key |
 | name          | string        | not null, indexed  |
+| created at    | datetime      | not null |
+| updated at    | datetime      | not null |
 
 ## playlists
 
@@ -43,6 +48,8 @@
 | id            | integer       | not null, primary key |
 | name          | string        | not null, indexed  |
 | creator_id    | integer       | not null |
+| created at    | datetime      | not null |
+| updated at    | datetime      | not null |
 
 ## playlist songs
 
@@ -50,6 +57,17 @@
 | ------------- |:-------------:| -----: |
 | id            | integer       | not null, primary key |
 | name          | string        | not null, indexed  |
-| playlist_id    | integer       | not null |
-| song_id    | integer       | not null |
+| playlist_id   | integer       | not null |
+| song_id       | integer       | not null |
+| created at    | datetime      | not null |
+| updated at    | datetime      | not null |
 
+## Friends
+
+| column name   | data type     | details|
+| ------------- |:-------------:| -----: |
+| id            | integer       | not null, primary key |
+| user_id       | string        | not null, indexed  |
+| friend_id     | integer       | not null |
+| created at    | datetime      | not null |
+| updated at    | datetime      | not null |
