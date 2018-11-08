@@ -26,8 +26,9 @@
 | column name   | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | not null, primary key |
-| title          | string        | not null, indexed  |
-| year          | integer        |   |
+| title          | string       | not null, indexed  |
+| year          | integer       |   |
+| genre         | string        |   |
 | artist_id     | integer       | not null |
 | created at    | datetime      | not null |
 | updated at    | datetime      | not null |
