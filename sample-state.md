@@ -82,6 +82,7 @@
          playlist: ["Playlist name cannot be blank."]
        },
        session: { currentUserId: 7 }
+     }
 }
 
        
