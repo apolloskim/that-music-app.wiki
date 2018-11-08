@@ -27,6 +27,7 @@
 | ------------- |:-------------:| -----: |
 | id            | integer       | not null, primary key |
 | title          | string        | not null, indexed  |
+| year          | integer        |   |
 | artist_id     | integer       | not null |
 | created at    | datetime      | not null |
 | updated at    | datetime      | not null |
