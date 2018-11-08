@@ -58,7 +58,6 @@
 | id            | integer       | not null, primary key |
 | name          | string        | not null, indexed  |
 | playlist_id   | integer       | not null |
-| song_id       | integer       | not null |
 | created at    | datetime      | not null |
 | updated at    | datetime      | not null |
 
