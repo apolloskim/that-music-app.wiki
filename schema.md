@@ -16,7 +16,7 @@
 | column name   | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | not null, primary key |
-| name          | string        | not null, indexed  |
+| title          | string        | not null, indexed  |
 | album_id      | integer       | not null |
 | created at    | datetime      | not null |
 | updated at    | datetime      | not null  |
@@ -26,7 +26,7 @@
 | column name   | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | not null, primary key |
-| name          | string        | not null, indexed  |
+| title          | string        | not null, indexed  |
 | artist_id     | integer       | not null |
 | created at    | datetime      | not null |
 | updated at    | datetime      | not null |
@@ -45,7 +45,7 @@
 | column name   | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | not null, primary key |
-| name          | string        | not null, indexed  |
+| title          | string        | not null, indexed  |
 | creator_id    | integer       | not null |
 | created at    | datetime      | not null |
 | updated at    | datetime      | not null |
