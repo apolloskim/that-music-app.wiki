@@ -16,6 +16,8 @@
 
   ### `PLAYLISTS`
  * `GET /api/playlists` - returns playlist index
+ * `POST /api/playlists` - creates a new playlist
+ * `PATCH /api/playlists/:playlistId` - updates playlist
  * `GET /api/playlists/:playlistId` - returns info of a single playlist
 
   ### `ARTISTS`
