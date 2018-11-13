@@ -76,15 +76,15 @@
                albumIds: [3, 12]
               }
        }, 
-       ui: {
-         loading: true/false
-       },
-       errors: {
-         login: ["Incorrect email/username and password combination."],
-         playlist: ["Playlist name cannot be blank."]
-       },
-       session: { currentUserId: 7 }
-     }
+    },
+    ui: {
+      loading: true/false
+    },
+    errors: {
+      login: ["Incorrect email/username and password combination."],
+      playlist: ["Playlist name cannot be blank."]
+    },
+    session: { currentUserId: 7 }
 }
 
        
