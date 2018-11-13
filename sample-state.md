@@ -81,7 +81,7 @@
       loading: true/false
     },
     errors: {
-      login: ["Incorrect email/username and password combination."],
+      session: ["Incorrect email/username and password combination."],
       playlist: ["Playlist name cannot be blank."]
     },
     session: { currentUserId: 7 }
