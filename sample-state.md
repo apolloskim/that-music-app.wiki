@@ -36,14 +36,16 @@
                title: 'let it be',
                year: 1970,
                artist_id: 1,
-               songIds: [1, 3]
+               songIds: [1, 3],
+               genre: "rock"
               }, 
              2: { 
                id: 2,
                title: 'hey Jude',
                year: 1970,
                artist_id: 1,
-               songIds: [2, 4]
+               songIds: [2, 4],
+               genre: "rock"
               }
        }, 
        playlists: {
